@@ -1,6 +1,6 @@
 module my-library
 
-go 1.23.5
+go 1.23.8
 
 toolchain go1.23.6
 
